@@ -1,2 +1,2 @@
-print("Hello from MASTER")
+print("Hello from MASTER + FEATURE")
 print("Refactor line")
