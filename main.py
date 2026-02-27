@@ -1,2 +1,2 @@
-print("Hello, Git!")
+print("Hello from MASTER")
 print("Refactor line")
